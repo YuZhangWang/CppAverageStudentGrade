@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/69AverageStudentGrade` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppAverageStudentGrade`](https://github.com/YuZhangWang/CppAverageStudentGrade) |
-| 配套博客 | [Average Student Grade](https://yuzhang.wang/project-cpp-average-student-grade/) |
+| 配套博客 | [Average Student Grade](https://yuzhang.wang/175-cpp-average-student-grade/) |
 
 ## 目录结构
 
@@ -138,7 +138,7 @@ int OneGradeAverage(char Buff[5005][100])
 
 ## 相关文章
 
-- 博客文章：[Average Student Grade](https://yuzhang.wang/project-cpp-average-student-grade/)
+- 博客文章：[Average Student Grade](https://yuzhang.wang/175-cpp-average-student-grade/)
 - GitHub 仓库：[CppAverageStudentGrade](https://github.com/YuZhangWang/CppAverageStudentGrade)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
